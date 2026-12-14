@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+
+
+  <title>Interbank Empresas - Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    .header-security {
+      background: #004d25;
+      color: #fff;
+      padding: 10px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .left-panel {
+      flex: 1;
+      background: url('fondo2.png') no-repeat center center;
+      background-size: cover;
+    }
+
+    .right-panel {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f5f5;
+    }
+
+    .login-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, .2);
+      width: 400px;
+    }
+
+    .login-box img {
+      display: block;
+      margin: 0 auto 30px auto;
+      height: 35px;
+      /* Logo más pequeño y elegante */
+    }
+
+    .tabs {
+      display: flex;
+      margin-bottom: 20px;
+    }
+
+    .tabs div {
+      flex: 1;
+      text-align: center;
+      padding: 12px;
+      cursor: pointer;
+      border-bottom: 3px solid #ccc;
+      font-weight: bold;
+    }
+
+    .tabs .active {
+      border-bottom: 3px solid #009b3a;
+      color: #009b3a;
+    }
+
+    .field-wrapper {
+      margin-bottom: 20px;
+    }
+
+    .field-wrapper input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    .checkbox input {
+      margin-right: 8px;
+    }
+
+    .form-btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 4px;
+      background: #009b3a;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .form-btn:hover {
+      background: #007a2a;
+    }
+
+    .links {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 13px;
+    }
+
+    .links a {
+      color: #009b3a;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header-security">
+    Revisa que la URL de la página sea: https://empresas.interbank.pe/login
+  </div>
+  <div class="container">
+    <!-- Panel izquierdo solo con la imagen -->
+    <div class="left-panel"></div>
+
+    <!-- Panel derecho -->
+    <div class="right-panel">
+      <div class="login-box">
+        <!-- Logo correcto -->
+        <img src="logo.webp" alt="Interbank Empresas">
+        <div class="tabs">
+          <div class="active">Doc. Identidad</div>
+          <div>TIE</div>
+        </div>
+        <div class="field-wrapper">
+          <input id="usuario-empresa" type="text" placeholder="Usuario (DNI o número)">
+        </div>
+        <div class="checkbox">
+          <input type="checkbox" id="recordar-empresa"> <label for="recordar-empresa">Recordar usuario</label>
+        </div>
+        <div class="field-wrapper">
+          <input id="password-empresa" type="password" placeholder="Contraseña">
+          <div id="toggle-empresa" style="font-size:12px; color:#009b3a; cursor:pointer; margin-top:5px;">👁
+            Mostrar/Ocultar</div>
+        </div>
+        <button id="submit-empresa" class="form-btn">Iniciar sesión</button>
+        <div class="links">
+          <a href="#">Recuperar contraseña</a> | <a href="#">Soy usuario nuevo</a><br>
+          <a href="#">¿Aún no estás afiliado? Afíliate aquí</a><br>
+          <a href="#">📞 Contáctanos</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+
+</html>

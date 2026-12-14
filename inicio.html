@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio - Selección de acceso</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin:0; font-family:sans-serif;
+      background:#009b3a; /* Fondo verde corporativo */
+      display:flex; justify-content:center; align-items:center; height:100vh;
+      color:#fff;
+    }
+    .container {
+      text-align:center;
+    }
+    .container img {
+      display:block; margin:0 auto 30px auto; height:60px; /* Logo más grande */
+    }
+    .container h2 {
+      margin-bottom:30px; font-size:22px;
+    }
+    .btn {
+      display:block; width:250px; padding:15px; margin:15px auto;
+      border:none; border-radius:6px; font-size:16px; font-weight:bold; cursor:pointer;
+    }
+    .btn-persona {background:#fff; color:#009b3a;}
+    .btn-empresa {background:#fff; color:#ff9800;}
+    .btn-persona:hover {background:#f0f0f0;}
+    .btn-empresa:hover {background:#f0f0f0;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Logo corporativo -->
+    <img src="logo.png" alt="Interbank">
+    <h2>Seleccione tipo de acceso</h2>
+    <button class="btn btn-persona" onclick="location.href='index.html'">Acceso Personas</button>
+    <button class="btn btn-empresa" onclick="location.href='index2.html'">Acceso Empresas</button>
+  </div>
+</body>
+</html>
